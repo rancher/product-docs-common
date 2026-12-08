@@ -9,8 +9,8 @@ k3s-product-name: "SUSE® Rancher Prime: K3s"
 kubewarden-product-name: "SUSE Security Admission Controller"
 longhorn-product-name: "SUSE Storage"
 longhorn-product-name-tm: "SUSE® Storage"
-neuvector-product-name: "SUSE Security"
-neuvector-product-name-tm: "SUSE® Security"
+neuvector-product-name: "SUSE Security (NeuVector)"
+neuvector-product-name-tm: "SUSE® Security (NeuVector)"
 # Rancher attributes are soft set (@) so that they can be changed for SRFA
 rancher-prime: Cloud Native@
 rancher-product-name: SUSE Rancher Prime@
@@ -66,14 +66,6 @@ page-project-data: [
     'dsc-base-url3': 'os-manager',
   },
   {
-    'url-part': 'admission-controller',
-    'title': 'Admission Controller',
-    'fullTitle': 'SUSE Security Admission Controller',
-    'dsc-base-url': *dsc_base,
-    'dsc-base-url2': 'cloudnative',
-    'dsc-base-url3': 'admission-controller',
-  },
-  {
     'url-part': 'rke2',
     'title': 'RKE2',
     'fullTitle': 'SUSE Rancher Prime: RKE2',
@@ -104,7 +96,7 @@ page-project-data: [
   },
   {
     'url-part': 'security',
-    'title': 'SUSE Security',
+    'title': 'SUSE Security (NeuVector)',
     'dsc-base-url': *dsc_base,
     'dsc-base-url2': 'cloudnative',
     'dsc-base-url3': 'security',
@@ -140,13 +132,6 @@ page-project-data: [
     'dsc-base-url3': 'rancher-ai',
   },
   {
-    'url-part': 'vulnerability-scanner',
-    'title': 'SUSE Security Vulnerability Scanner',
-    'dsc-base-url': *dsc_base,
-    'dsc-base-url2': 'cloudnative',
-    'dsc-base-url3': 'vulnerability-scanner',
-  },
-  {
     # SUSE Security releases: /suse-security/<release>/<lang>/<component>/,
     # from the release-url-layout extension.
     'url-part': 'suse-security',
@@ -155,13 +140,6 @@ page-project-data: [
     'dsc-base-url': *dsc_base,
     'dsc-base-url2': 'cloudnative',
     'dsc-base-url3': 'suse-security',
-  },
-  {
-    'url-part': 'runtime-enforcer',
-    'title': 'SUSE Security Runtime Enforcer',
-    'dsc-base-url': *dsc_base,
-    'dsc-base-url2': 'cloudnative',
-    'dsc-base-url3': 'runtime-enforcer',
   },
   {
     'url-part': 'rancher-developer-access',
